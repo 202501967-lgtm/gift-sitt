@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اعمل هدية إلكترونية</title>
+<meta name="description" content="اعمل هدية إلكترونية بصورك وأغنيتك: كبسولة رأس السنة أو هدية عيد ميلاد.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Cairo:wght@400;700;800&family=Lemonada:wght@700&display=swap">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font:16px/1.6 Cairo,system-ui,sans-serif;background:#fff5f8;color:#3d1424;display:flex;flex-direction:column}
+header{padding:40px 18px 26px;text-align:center}
+h1{font:700 clamp(30px,6vw,48px)/1.2 Lemonada,Cairo,sans-serif;margin:0 0 8px;color:#b5174f}
+header p{margin:0 auto;max-width:52ch;font-size:17px}
+main{flex:1;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px;max-width:900px;width:100%;margin:0 auto;padding:10px 18px 40px}
+a.card{display:flex;flex-direction:column;justify-content:flex-end;min-height:300px;border-radius:26px;padding:26px;text-decoration:none;color:#fff;position:relative;overflow:hidden;transition:transform .2s}
+a.card:hover,a.card:focus-visible{transform:translateY(-4px)}
+a.card:focus-visible{outline:3px solid #e2477a;outline-offset:3px}
+.cap{background:radial-gradient(120% 90% at 50% 0%,#7a1a30,#3a0713)}
+.bd{background:radial-gradient(120% 90% at 50% 0%,#f6a0bf,#e2477a)}
+.card .ic{position:absolute;top:22px;left:50%;transform:translateX(-50%);font-size:90px;line-height:1}
+.card h2{margin:0 0 4px;font-size:28px}
+.cap h2{font-family:"Aref Ruqaa",serif;color:#f7ecd9}
+.bd h2{font-family:Lemonada,Cairo,sans-serif}
+.card p{margin:0 0 14px;opacity:.95}
+.card span.go{align-self:flex-start;background:#ffffff26;border:1px solid #ffffff66;border-radius:99px;padding:8px 18px;font-weight:800}
+footer{text-align:center;padding:0 18px 26px;font-size:14px;opacity:.7}
+@media (prefers-reduced-motion:reduce){a.card{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <h1>اعمل هدية إلكترونية ♡</h1>
+  <p>اختار نوع الهدية، حط صوركم وأغنيتكم واكتب رسالتك، ونزّل الهدية وابعتها لحد بتحبه.</p>
+</header>
+<main>
+  <a class="card cap" href="gift-sites/capsule/">
+    <div class="ic">💌</div>
+    <h2>كبسولة رأس السنة</h2>
+    <p>١٢ رسالة لكل شهر بصورها وأغنيتكم، ومتقفلة لحد الساعة ١٢ بالليل يوم ١ يناير.</p>
+    <span class="go">ابدأ ←</span>
+  </a>
+  <a class="card bd" href="gift-sites/gift/">
+    <div class="ic">🎂</div>
+    <h2>هدية عيد ميلاد</h2>
+    <p>باسوورد وبصمة وجواب وصور بأغنية، وفي الآخر تورتة يطفي شمعها.</p>
+    <span class="go">ابدأ ←</span>
+  </a>
+</main>
+<footer>الأغنية ممكن تكون mp3 أو أي فيديو، والصفحة بتاخد منه الصوت بس.</footer>
+</body>
+</html>
